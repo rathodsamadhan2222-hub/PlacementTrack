@@ -260,12 +260,32 @@ and browser workflows remain unverified.** See
 [`QA_SECURITY_AUDIT_REPORT.md`](QA_SECURITY_AUDIT_REPORT.md) for the source
 review, focused security-test results, and remaining limitations.
 
+
 ## Screenshots and Demonstration
 
-- **Screenshots:** Pending. No product screenshots are currently provided in
-  the repository.
-- **Live demonstration:** Pending. No deployed demonstration URL is
-  configured or documented.
+### Landing Page
+![Landing Page](screenshots/LandingPage.png.png)
+
+![Landing Page 2](screenshots/LandingPage2.png.png)
+
+![Landing Page 3](screenshots/LandingPage3.png.png)
+
+### Dashboard
+![Dashboard](screenshots/Dashboard.png.png)
+
+### Applications
+![Applications](screenshots/Application.png.png)
+
+![Application Status](screenshots/Application%20Status.png.png)
+
+### Interviews
+![Interviews](screenshots/Interview.png.png)
+
+### Analytics and Reports
+![Analytics and Reports](screenshots/Analytics%26Report.png.png)
+
+Live demonstration: Pending deployment.
+
 
 ## AI Development Experience — Code0
 
