@@ -1,0 +1,38 @@
+
+:root {
+  font-family: "Public Sans", sans-serif;
+
+  /* Backgrounds */
+  --bg-primary: #10111b;
+  --bg-secondary: #151725;
+  --bg-surface: #1b1d2b;
+  --bg-elevated: #222438;
+
+  /* Brand */
+  --primary: #696cff;
+  --primary-hover: #5f61e6;
+  --primary-soft: rgba(105, 108, 255, 0.12);
+  --accent: #20c7b7;
+
+  /* Text */
+  --text-primary: #f5f6fc;
+  --text-secondary: #a6a8ba;
+  --text-muted: #777b91;
+
+  /* Borders and effects */
+  --border: rgba(255, 255, 255, 0.09);
+  --shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+
+  /* Layout */
+  --container: 1200px;
+  --navbar-height: 76px;
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+
+  /* Motion */
+  --transition: 200ms ease;
+}
